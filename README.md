@@ -101,7 +101,6 @@ Educational web application focused on connecting students and educational resou
 
 ---
 
-
 ## 📊 GitHub Statistics
 
 <p align="center">
@@ -119,11 +118,9 @@ Educational web application focused on connecting students and educational resou
 
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
+---
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
-
-### 🔝 Top Contributed Repo
-
+[View my GitHub contributions →](https://github.com/AAYOUBhou44a?tab=repositories)
 [View my GitHub contributions →](https://github.com/AAYOUBhou44a?tab=repositories)
 
 ---
