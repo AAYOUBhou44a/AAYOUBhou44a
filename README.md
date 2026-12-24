@@ -101,18 +101,17 @@ Educational web application focused on connecting students and educational resou
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Overview
 
 <p align="center">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=AAYOUBhou44a&show_icons=true&theme=github_dark&include_all_commits=true" alt="GitHub Statistics" />
-  <img height="180" src="https://streak-stats.demolab.com/?user=AAYOUBhou44a&theme=dark&hide_border=true" alt="GitHub Contribution Streak" />
+  <img src="https://img.shields.io/badge/Commits-Hundreds-blue?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/Projects-19-success?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/Focus-Full--Stack%20Development-purple?style=for-the-badge&logo=javascript" />
 </p>
 
 <p align="center">
-  <img width="50%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AAYOUBhou44a&layout=compact&theme=github_dark&langs_count=8" alt="Most Used Languages" />
+  <b>Building projects, improving my skills, and learning something new every day.</b>
 </p>
-
----
 
 ### ✍️ Random Dev Quote
 
