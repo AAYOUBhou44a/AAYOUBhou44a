@@ -101,19 +101,24 @@ Educational web application focused on connecting students and educational resou
 
 ---
 
-## 📊 GitHub Stats
 
-![Ayoub's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AAYOUBhou44a&theme=github_dark)
+## 📊 GitHub Statistics
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=AAYOUBhou44a&theme=dark&hide_border=false)
+<p align="center">
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=AAYOUBhou44a&show_icons=true&theme=github_dark&include_all_commits=true" alt="GitHub Statistics" />
+  <img height="180" src="https://streak-stats.demolab.com/?user=AAYOUBhou44a&theme=dark&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
 
-![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AAYOUBhou44a&theme=github_dark)
+<p align="center">
+  <img width="50%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AAYOUBhou44a&layout=compact&theme=github_dark&langs_count=8" alt="Most Used Languages" />
+</p>
 
-## 🏆 GitHub Trophies
-
-![GitHub Trophies](./trophy.svg)
+---
 
 ### ✍️ Random Dev Quote
+
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+
 
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
